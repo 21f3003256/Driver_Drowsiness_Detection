@@ -1,0 +1,2 @@
+frame,left_area_px,right_area_px,area_ratio,left_used,right_used,left_cheek_T,right_cheek_T,average_cheek_T,forehead_T,forehead_source,forehead_is_artery,left_minus_forehead,right_minus_forehead,weak_landmarks
+261207_154625,1922,2080,0.924038461538462,1,1,33.3,33.52,33.41,33.7951011235955,centre (single line near the nose line),1,-0.495101123595504,-0.275101123595498,0

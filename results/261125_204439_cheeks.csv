@@ -1,0 +1,2 @@
+frame,left_area_px,right_area_px,area_ratio,left_used,right_used,left_cheek_T,right_cheek_T,average_cheek_T,forehead_T,forehead_source,forehead_is_artery,left_minus_forehead,right_minus_forehead,weak_landmarks
+261125_204439,1803,2931,0.615148413510747,1,1,25.03,30.74,27.885,33.1402479892762,right (image) only,1,-8.11024798927615,-2.40024798927616,1
